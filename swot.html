@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SWOT Analysis - RR-GAMING</title>
+  <!-- CSS utama -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- CSS khusus SWOT -->
+  <link rel="stylesheet" href="assets/css/swot.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="assets/rr.jpg" alt="Logo RR-GAMING" class="logo-img">
+      <span>RR-GAMING</span>
+    </div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul class="nav-links" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="proses-bisnis.html">Proses Bisnis</a></li>
+      <li><a href="analisis-masalah.html">Analisis Masalah</a></li>
+      <li><a href="swot.html" class="active">SWOT</a></li>
+      <li><a href="strategi-Utama.html">Strategi Utama</a></li>
+      <li><a href="roadmap.html">Roadmap</a></li>
+      <li><a href="profil-umkm.html">Profil UMKM</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- KONTEN SWOT -->
+  <section class="swot">
+    <div class="swot-container">
+      <h2>SWOT ANALISIS RR-GAMING</h2>
+      <img src="assets/swot.jpg" alt="SWOT Diagram RR-GAMING">
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 RR-GAMING. Semua Hak Dilindungi.</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('menu').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>

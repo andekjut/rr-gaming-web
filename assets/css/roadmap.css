@@ -1,0 +1,59 @@
+/* ROADMAP */
+.roadmap {
+  padding: 80px 20px;
+  background-color: #111;
+  color: white;
+  text-align: center;
+}
+
+.roadmap-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.roadmap-container h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #f1efed; /* warna emas konsisten */
+}
+
+.roadmap-container p {
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+.roadmap-image img {
+  width: 100%;        /* penuh menyesuaikan layar */
+  max-width: 1000px;  /* batas maksimal di laptop */
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(255,255,255,0.1);
+  margin: auto;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .roadmap-container h2 {
+    font-size: 24px;
+  }
+
+  .roadmap-container p {
+    font-size: 14px;
+  }
+
+  .roadmap-image img {
+    max-width: 95%;   /* hampir penuh di HP */
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+}

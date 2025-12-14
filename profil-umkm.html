@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil UMKM - RR-GAMING</title>
+  <!-- CSS utama -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- CSS khusus profil -->
+  <link rel="stylesheet" href="assets/css/profil-utama.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="assets/rr.jpg" alt="Logo RR-GAMING" class="logo-img">
+    <span>RR-GAMING</span>
+  </div>
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  <ul class="nav-links" id="menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="proses-bisnis.html">Proses Bisnis</a></li>
+    <li><a href="analisis-masalah.html">Analisis Masalah</a></li>
+    <li><a href="swot.html">SWOT</a></li>
+    <li><a href="strategi-Utama.html">Strategi Utama</a></li>
+    <li><a href="roadmap.html">Roadmap</a></li>
+    <li><a href="profil-umkm.html" class="active">Profil UMKM</a></li>
+    <li><a href="kontak.html">Kontak</a></li>
+  </ul>
+</nav>
+
+  <!-- PROFIL SECTION -->
+  <section class="profil-umkm">
+    <div class="gambar-overlay">
+  <img src="assets/menu2.jpg" alt="RR-GAMING Setup">
+
+</div>
+    </div>
+  </section>
+
+  <!-- LOKASI USAHA -->
+<section class="lokasi">
+  <div class="lokasi-container">
+    <!-- MAPS -->
+    <div class="map-box">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d995.00932688485!2d119.6597313!3d-4.0127467!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2d95bb0030becd7d%3A0x62ac2aec702c532b!2sDOUBLE%20R%20PLAYSTATION!5e0!3m2!1sid!2sid!4v1765692794320!5m2!1sid!2sid" 
+        width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+
+    <!-- ALAMAT -->
+    <div class="alamat-box">
+      <h2>Alamat RR-GAMING</h2>
+      <p>DOUBLE R PLAYSTATION<br>
+      Komplek Hijau Perumnas, Galung Maloang<br>
+      Kec. Bacukiki, Kota Parepare, Sulawesi Selatan</p>
+      <p><strong>Kontak:</strong> 0822-9236-7989</p>
+    </div>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 RR-GAMING. Semua Hak Dilindungi.</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('menu').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>

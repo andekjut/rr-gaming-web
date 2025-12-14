@@ -1,0 +1,74 @@
+/* PROSES BISNIS */
+.proses-bisnis {
+  padding: 80px 20px;
+  background-color: #111;
+  color: white;
+  text-align: center;
+}
+
+.proses-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.proses-container h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.proses-container p {
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+.flowchart-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.flowchart-item {
+  flex: 1;
+  min-width: 250px;
+  max-width: 350px;
+}
+
+.flowchart-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(255,255,255,0.1);
+}
+
+.flowchart-item p {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .flowchart-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .flowchart-item {
+    max-width: 90%;
+  }
+}
+/* Default: menu disembunyikan di HP */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  /* Saat tombol ditekan, menu muncul */
+  .nav-links.active {
+    display: flex;
+  }
+}

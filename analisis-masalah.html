@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analisis Masalah - RR-GAMING</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/analisis.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="assets/rr.jpg" alt="Logo RR-GAMING" class="logo-img">
+      <span>RR-GAMING</span>
+    </div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul class="nav-links" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="proses-bisnis.html">Proses Bisnis</a></li>
+      <li><a href="analisis-masalah.html" class="active">Analisis Masalah</a></li>
+      <li><a href="swot.html">SWOT</a></li>
+      <li><a href="strategi-Utama.html">Strategi Utama</a></li>
+      <li><a href="roadmap.html">Roadmap</a></li>
+      <li><a href="profil-umkm.html">Profil UMKM</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- KONTEN ANALISIS MASALAH -->
+  <section class="analisis">
+    <h2>Analisis Masalah RR-GAMING</h3>
+    <div class="analisis-container">
+      <div class="analisis-item">
+        <img src="assets/analisi1.jpg" alt="Masalah 1">
+        <h3>Sistem Booking Tidak Terstruktur</h3>
+        <p>Pelanggan harus datang langsung untuk menanyakan ketersediaan PS. Tidak ada sistem booking</p>
+      </div>
+      <div class="analisis-item">
+        <img src="assets/analisi2.jpg" alt="Masalah 2">
+        <h3>Informasi ketersediaan tidak Real-time</h3>
+        <p>Operator mengecek unit PS secara manual yang berdampak, risiko unit "double-booking" atau konflik jadwal di karenakan tidak adanya Sistem database waktu.</p>
+      </div>
+      <div class="analisis-item">
+        <img src="assets/analisi3.jpg" alt="Masalah 3">
+        <h3>Penambahan durasi dilakukan manual</h3>
+        <p>Ketika pelanggan ingin menambah waktu bermain, prosesnya tidak dilakukan melalui sistem atau aplikasi, tetapi dilakukan dengan cara memberitahu petugas secara langsung.</p>
+      </div>
+      <div class="analisis-item">
+        <img src="assets/analisi4.jpg" alt="Masalah 4">
+        <h3>Pencatatan Pemasukan Manual</h3>
+        <p>Pencatatan pemasukan dilakukan secara manual di buku, yang beresiko buku catatan bisa saja hilang/rusak</p>
+      </div>
+      <div class="analisis-item">
+        <img src="assets/analisi5.jpg" alt="Masalah 5">
+        <h3>Tidak ada integrasi antara pembayaran dan data transaksi</h3>
+        <p>Pembayaran QRIS hanya dipakai sebagai transfer, tapi datanya tidak masuk laporan otomatis, yang berdampak pemasukan harus ditulis ulang, risiko selisih dikarenakan tidak ada ERP mini atau sistem POS terintegrasi</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 RR-GAMING. Semua Hak Dilindungi.</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('menu').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>
